@@ -25,8 +25,10 @@ export default function CookieBanner() {
   }, []);
 
   const acceptAll = () => {
-    setPreferences({ necessary: true, analytics: true, marketing: true });
-    saveConsent();
+    const allPrefs = { necessary: true, analytics: true, marketing: true };
+    setPreferences(allPrefs);
+    localStorage.setItem("talanta-cookie-consent", JSON.stringify(allPrefs));
+    setIsVisible(false);
   };
 
   const saveConsent = () => {

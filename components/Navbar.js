@@ -18,9 +18,9 @@ export default function Navbar() {
         </div>
       </div>
       <div className="flex items-center gap-4 text-sm font-medium">
-        <a href="http://localhost:5173" className="text-gray-300 hover:text-white transition-colors">Log In</a>
-        <a 
-          href="http://localhost:5173" 
+        <a href="/login" className="text-gray-300 hover:text-white transition-colors">Log In</a>
+        <a
+          href="/signup"
           className="flex items-center gap-1 bg-primary hover:bg-primaryHover text-black px-5 py-2 rounded-full font-bold transition-all shadow-[0_0_15px_rgba(255,176,0,0.3)]"
         >
           Get started <ArrowRight size={16} strokeWidth={3} />

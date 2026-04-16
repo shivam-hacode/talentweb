@@ -134,8 +134,8 @@ export default function DynamicPage({ params }) {
            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(255,176,0,0.15)_0%,_transparent_70%)] pointer-events-none" />
            <h2 className="text-3xl font-bold text-white mb-4 relative z-10 tracking-tight">Ready to transform your hiring?</h2>
            <p className="text-gray-400 mb-8 max-w-xl mx-auto relative z-10">Start today with unlimited candidate processing and a complimentary voice agent pilot program.</p>
-           <a 
-            href="http://localhost:5173" 
+           <a
+            href="/signup"
             className="inline-flex items-center justify-center gap-2 bg-primary hover:bg-primaryHover text-black px-8 py-3.5 rounded-full font-bold text-base transition-all shadow-[0_0_20px_rgba(255,176,0,0.4)] relative z-10"
            >
              Go to Dashboard

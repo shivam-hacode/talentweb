@@ -26,7 +26,7 @@ export default function CTA() {
           
           <div className="flex flex-col sm:flex-row justify-center gap-4 mb-16">
             <a
-              href="http://localhost:5173"
+              href="/signup"
               className="inline-flex justify-center items-center bg-primary hover:bg-primaryHover px-8 py-3.5 rounded-full font-bold transition-all text-black shadow-[0_0_20px_rgba(255,176,0,0.3)] hover:shadow-[0_0_30px_rgba(255,176,0,0.5)]"
             >
               Get started for free
